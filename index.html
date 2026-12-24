@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- header of the page -->
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Plan your day and finish your work on time.</p>
+  </header>
+
+  <main>
+
+    <!-- form to add a new task -->
+    <section class="add-task">
+      <h2>Add New Task</h2>
+      <form>
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" placeholder="Enter your task">
+        </div>
+
+        <div class="form-group">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date">
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option>Low</option>
+            <option selected>Medium</option>
+            <option>High</option>
+          </select>
+        </div>
+
+        <button type="submit" class="add-btn">Add Task</button>
+      </form>
+    </section>
+
+    <!-- task list section -->
+    <section class="task-list">
+      <h2>My Tasks</h2>
+
+      <!-- filter buttons -->
+      <div class="filters">
+        <button class="active">All</button>
+        <button>Active</button>
+        <button>Completed</button>
+      </div>
+
+      <ul>
+        <li>
+          <input type="checkbox" checked>
+          <span class="task-name done">Complete DigiSkills exercise</span>
+          <span class="priority high">High</span>
+          <span class="date">2026-12-26</span>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox" checked>
+          <span class="task-name done">Revise HTML and CSS notes</span>
+          <span class="priority medium">Medium</span>
+          <span class="date">2026-12-27</span>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="task-name">Prepare university assignment</span>
+          <span class="priority high">High</span>
+          <span class="date">2026-12-30</span>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="task-name">Practice JavaScript basics</span>
+          <span class="priority medium">Medium</span>
+          <span class="date">2027-01-02</span>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="task-name">Buy a new notebook</span>
+          <span class="priority low">Low</span>
+          <span class="date">2027-01-05</span>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>My Daily Tasks &copy; 2026 - Made by Muhammad Asad</p>
+  </footer>
+
+</body>
+</html>
