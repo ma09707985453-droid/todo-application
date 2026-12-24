@@ -1,0 +1,214 @@
+/* My Daily Tasks - simple styling */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6fb;
+  color: #222;
+}
+
+header {
+  background-color: #2f54eb;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header p {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+main {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+section {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #2f54eb;
+}
+
+/* add task form */
+form {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 150px;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.add-btn {
+  background-color: #2f54eb;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.add-btn:hover {
+  background-color: #1d39c4;
+}
+
+/* filter buttons */
+.filters {
+  margin-bottom: 15px;
+}
+
+.filters button {
+  padding: 8px 18px;
+  margin-right: 8px;
+  border: 1px solid #2f54eb;
+  background-color: white;
+  color: #2f54eb;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filters button.active {
+  background-color: #2f54eb;
+  color: white;
+}
+
+/* task list */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 10px;
+  border-bottom: 1px solid #eee;
+  flex-wrap: wrap;
+}
+
+.task-name {
+  flex: 1;
+  min-width: 180px;
+}
+
+/* completed task */
+.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* priority labels */
+.priority {
+  color: white;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.low {
+  background-color: #52c41a;
+}
+
+.medium {
+  background-color: #fa8c16;
+}
+
+.high {
+  background-color: #f5222d;
+}
+
+.date {
+  font-size: 13px;
+  color: #666;
+}
+
+.edit-btn, .delete-btn {
+  border: none;
+  padding: 7px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.edit-btn {
+  background-color: #13a8a8;
+}
+
+.delete-btn {
+  background-color: #f5222d;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* responsive design for tablet and mobile */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 26px;
+  }
+
+  form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+
+  li {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 15px;
+  }
+
+  .filters button {
+    padding: 7px 12px;
+    margin-bottom: 8px;
+  }
+
+  .task-name {
+    min-width: 130px;
+  }
+}
